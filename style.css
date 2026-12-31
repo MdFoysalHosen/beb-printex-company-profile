@@ -162,6 +162,8 @@ p{text-wrap:pretty}
 .md{background:var(--plum)}
 .md .pic{position:absolute;left:0;top:0;bottom:0;width:78rem;background:#fff;clip-path:polygon(0 0,100% 0,82% 100%,0 100%)}
 .md .pic img{position:absolute;left:0;bottom:0;width:78rem}
+.md .logo{background:var(--blush)}
+.md .logo img{left:19rem;bottom:auto;top:50%;width:34rem;transform:translateY(-50%)}
 .md .txt{position:absolute;left:86rem;right:14rem;top:18rem}
 .md .txt p{margin-top:3.4rem;font-size:3rem;line-height:1.5}
 .md .who{margin-top:5rem}
@@ -196,6 +198,7 @@ p{text-wrap:pretty}
 .end h2{position:absolute;left:12rem;top:36rem;font-size:15rem;letter-spacing:-.035em}
 .end .txt{position:absolute;left:12rem;top:57rem;width:88rem}
 .end .txt p{margin-top:2.6rem;font-size:2.8rem}
+.end .foot{left:0;right:0;bottom:0;height:11rem;padding:0 12rem .8rem;background:var(--navy)}
 
 @page{size:1920px 1080px;margin:0}
 @media print{html{font-size:10px}.bar{display:none}}
@@ -232,6 +235,7 @@ p{text-wrap:pretty}
   .c3 .t img{height:auto;aspect-ratio:4/3}
   .c3 .t div,.c3 .t:first-child div{position:static;height:auto;padding:3.5rem 4rem 5rem}
   .patch .foot{margin:0 -4rem -6rem;padding:4rem;background:var(--navy)}
+  .end .foot{height:auto;margin:8rem -4rem -6rem;padding:4rem 4rem 4.8rem}
   .hero{display:flex;flex-direction:column}
   .hero .in{order:0}.hero .big{order:1}.hero .foot{order:2}
   .hero .big,.hero.flip .big{position:static;width:calc(100% + 8rem);margin:7rem -4rem 0}
@@ -242,7 +246,7 @@ p{text-wrap:pretty}
   .steps{grid-template-columns:1fr;gap:5rem}
   .promise{grid-template-columns:1fr;gap:3rem;margin-top:7rem}
   .md .pic{position:relative;width:82rem;max-width:calc(100% + 8rem);height:104rem;margin:-11rem -4rem 8rem;clip-path:polygon(0 0,100% 0,100% 92%,0 100%)}
-  .md .pic img{width:100%}
+  .md .pic img{width:100%}.md .logo{height:60rem}.md .logo img{left:50%;width:32rem;transform:translate(-50%,-50%)}
   .brands{grid-template-columns:repeat(2,1fr)}.brands li{height:17rem;font-size:3.8rem}.brands img{width:calc(var(--w)*1.45)}.brands span{font-size:2.6rem}
   .band{position:static;width:calc(100% + 8rem);height:40rem;margin:7rem -4rem 0}
   .contact dd{font-size:3.9rem}.contact .panel h3{margin-top:0}
