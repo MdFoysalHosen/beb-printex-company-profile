@@ -69,9 +69,11 @@ p{text-wrap:pretty}
 .cats span{font-weight:600}
 
 /* company information */
+.info .in{top:25.6rem}
+@media print,(min-width:1201px){.info .in h2{font-size:8rem;line-height:7.6rem}}
 .info dl{margin-top:5rem;width:100rem}
 .info dl div{display:grid;grid-template-columns:32rem 1fr;gap:3rem;padding:2.7rem 0;border-top:1px solid var(--line);font-size:2.7rem}
-.info dt{color:var(--soft)}.info dd{font-weight:600}
+.info dt{color:var(--soft);font-weight:500}.info dd{font-weight:600}
 .info dl div:last-child{border-bottom:1px solid var(--line)}
 .panel{position:absolute;right:0;top:0;bottom:0;width:62rem;background:var(--plum);color:#fff;padding:0 6rem;display:flex;flex-direction:column;justify-content:center;gap:5rem}
 .panel h3{font-size:4.4rem;line-height:1.05}
