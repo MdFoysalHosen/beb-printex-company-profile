@@ -57,7 +57,7 @@ p{text-wrap:pretty}
 .navybar{position:absolute;left:0;right:0;bottom:0;height:8rem;background:var(--navy);display:flex;align-items:center;gap:5rem;padding:0 12rem;font:500 2.8rem/1 "Inter Tight",Arial,sans-serif;color:var(--blush)}
 
 /* about */
-.about .fill{left:0;top:0;object-position:11.5% 50%;width:88rem;height:100%;clip-path:polygon(0 0,100% 0,71.39% 100%,0 100%)}
+.about .fill{left:0;top:-1.256rem;object-position:11.5% 50%;width:88rem;height:110.51rem;clip-path:polygon(0 0,100.33% 0,71.06% 100%,0 100%)}
 .about .txt{position:absolute;left:92rem;right:12rem;top:14rem}
 .about .foot{left:92rem}
 .about .txt p{margin-top:3rem;color:var(--soft);font-size:2.7rem}
@@ -181,7 +181,7 @@ p{text-wrap:pretty}
 .brands{display:grid;grid-template-columns:repeat(8,1fr);margin-top:5rem;border-top:1px solid var(--line);border-left:1px solid var(--line)}
 .brands li{height:15rem;display:flex;align-items:center;justify-content:center;text-align:center;border-right:1px solid var(--line);border-bottom:1px solid var(--line);font:600 2.9rem/1.1 "Inter Tight",Arial,sans-serif;color:var(--navy);padding:0 1.5rem;flex-direction:column}
 .brands img{display:block;width:var(--w);height:auto}
-.brands span{font-size:1.8rem;margin-top:.8rem}
+.brands span{font-size:1.8rem;line-height:3.2rem;margin-top:.8rem}
 
 /* contact */
 .contact .in{right:80rem}
